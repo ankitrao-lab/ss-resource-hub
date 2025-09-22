@@ -24,8 +24,8 @@ cp env-template.txt .env
 ### 1.2 Edit .env file
 Replace with your actual values:
 ```
-SLACK_BOT_TOKEN=xoxb-1234567890-1234567890123-abcdefghijklmnopqrstuvwx
-SLACK_SIGNING_SECRET=abcdef1234567890abcdef1234567890
+SLACK_BOT_TOKEN=xoxb-YOUR-BOT-TOKEN-HERE
+SLACK_SIGNING_SECRET=YOUR-SLACK-SIGNING-SECRET-HERE
 GOOGLE_API_KEY=AIzaSyDchDTdsKWkr1fnhjzjH6yC3Wo1jyPfziE
 SPREADSHEET_ID=1HhDdL_wScUXLxYiwCoMx4auNkl_3svENooMkPr-Xx0Q
 SLACK_CHANNEL=#project-updates

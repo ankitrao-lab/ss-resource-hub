@@ -1,8 +1,8 @@
 # Copy this file to .env and fill in your actual values
 
 # Slack Bot Configuration
-SLACK_BOT_TOKEN=xoxb-1004923784800-9504667480160-gCQjpzMKqVf8hmtPAeFFN8Yq
-SLACK_SIGNING_SECRET=b356191b9c37a95fade414c7fd55766f
+SLACK_BOT_TOKEN=xoxb-YOUR-BOT-TOKEN-HERE
+SLACK_SIGNING_SECRET=YOUR-SLACK-SIGNING-SECRET-HERE
 
 # Google Sheets Configuration  
 GOOGLE_API_KEY=AIzaSyDchDTdsKWkr1fnhjzjH6yC3Wo1jyPfziE
